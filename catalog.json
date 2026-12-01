@@ -1,49 +1,16 @@
-
-[
-  {
-    "id": "test-film-1",
-    "title": "Тестовый фильм",
-    "category": "Фильмы",
-    "categories": [
-      "Фильмы"
-    ],
-    "type": "film",
-    "description": "Тестовая карточка фильма для проверки плеера.",
-    "rutubeUrl": "https://rutube.ru/video/906c0a422283361c39627e97a73802f5/",
-    "posterUrl": "",
-    "season": 0,
-    "episode": 0,
-    "seriesTitle": "Тестовый фильм"
-  },
-  {
-    "id": "test-series-1",
-    "title": "Серия 1 — Тестовый сериал",
-    "category": "Мультсериалы",
-    "categories": [
-      "Мультсериалы"
-    ],
-    "type": "episode",
-    "description": "Первая серия для проверки группировки по сезонам и сериям.",
-    "rutubeUrl": "https://rutube.ru/video/34e95eb8f986d67a19a617a368846968/",
-    "posterUrl": "",
-    "season": 1,
-    "episode": 1,
-    "seriesTitle": "Тестовый сериал"
-  },
-  {
-    "id": "test-ny-1",
-    "title": "Новогодний тестовый ролик",
-    "category": "С Новым Годом!",
-    "categories": [
-      "С Новым Годом!",
-      "Мультфильмы"
-    ],
-    "type": "film",
-    "description": "Карточка для проверки категории С Новым Годом!.",
-    "rutubeUrl": "https://rutube.ru/video/4d6b576d72b9692d729f468740a630a8/",
-    "posterUrl": "",
-    "season": 0,
-    "episode": 0,
-    "seriesTitle": "Новогодний тестовый ролик"
-  }
-]
+{
+  "id": "ded-moroz-i-leto",
+  "title": "Дед Мороз и лето",
+  "category": "Мультфильмы",
+  "categories": [
+    "Мультфильмы",
+    "С Новым Годом!"
+  ],
+  "type": "film",
+  "description": "Дед Мороз и лето — любимая новогодняя классика! Добрая и смешная сказка о приключениях Деда Мороза, которая понравится и детям, и взрослым.",
+  "rutubeUrl": "https://rutube.ru/video/5bd33d17790286455c4a1a7f445f5a0d/",
+  "posterUrl": "",
+  "season": 0,
+  "episode": 0,
+  "seriesTitle": "Дед Мороз и лето"
+}
